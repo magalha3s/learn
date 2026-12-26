@@ -13,6 +13,6 @@ source .venv/bin/activate
 
 # Install dependencies
 pip install --upgrade pip
-pip install torch torchvision matplotlib scikit-learn pandas
+pip install pandas numpy
 
 echo "Environment setup completed successfully!"
